@@ -1,4 +1,4 @@
-# GTAVI Dynamic Dispatch
+# Dynamic Dispatch
 
 A script mod for GTA V (Legacy) that removes instant telepathic police responses and replaces them with witness 911 calls, CCTV and plate checks, physical evidence traces, and post-pursuit Heat.
 
@@ -34,7 +34,7 @@ Ambient wanted stars stay suppressed until an officer sees the crime or someone 
 
 - Grand Theft Auto V (Legacy Edition)
 - [ScriptHookV](http://www.dev-c.com/gtav/scripthookv/)
-- [ScriptHookVDotNet v3.6.0+](https://github.com/scripthookvdotnet/scripthookvdotnet/releases) (`ScriptHookVDotNet3.dll`)
+- [ScriptHookVDotNet v3.6.0+](https://github.com/scripthookvdotnet/scripthookvdotnet-nightly/releases) (`ScriptHookVDotNet3.dll`)
 
 ## Installation
 
