@@ -1,0 +1,8 @@
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.csproj.AssemblyReference.cache
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.AssemblyInfoInputs.cache
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.AssemblyInfo.cs
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.csproj.CoreCompileInputs.cache
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\bin\Release\net48\GTAVI_DynamicDispatch.ini
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\bin\Release\net48\GTAVI_DynamicDispatch.dll
+D:\Games\Games\Projects\GTA V PROJECTS\GTAVI_DynamicDispatch\src\GTAVI_DynamicDispatch\obj\Release\net48\GTAVI_DynamicDispatch.dll

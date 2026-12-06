@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0TVcS6RKbXU=",
+  "success": true,
+  "projectFilePath": "D:\\Games\\Games\\Projects\\GTA V PROJECTS\\GTAVI_DynamicDispatch\\src\\GTAVI_DynamicDispatch\\GTAVI_DynamicDispatch.csproj",
+  "expectedPackageFiles": [
+    "D:\\WinMod27Work\\cache\\nuget\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "D:\\WinMod27Work\\cache\\nuget\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512",
+    "D:\\WinMod27Work\\cache\\nuget\\scripthookvdotnet3\\3.6.0\\scripthookvdotnet3.3.6.0.nupkg.sha512"
+  ],
+  "logs": []
+}
